@@ -1,0 +1,14 @@
+{
+  "name": "cypress-testtimeout-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "npm install",
+    "no-limit": "cypress run --browser chrome --spec cypress/e2e/no-limit.cy.ts",
+    "with-limit": "cypress run --browser chrome --spec cypress/e2e/with-limit.cy.ts"
+  },
+  "devDependencies": {
+    "cypress": "16.6.0",
+    "typescript": "^5.9.3"
+  }
+}

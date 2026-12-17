@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "noEmit": true,
+    "types": ["cypress"],
+    "skipLibCheck": true
+  },
+  "include": ["cypress", "cypress.config.ts"]
+}
